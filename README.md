@@ -109,7 +109,8 @@ In the Supabase SQL Editor (or Supabase CLI), run in order:
 1. `supabase/migrations/001_initial_schema.sql`
 2. `supabase/migrations/002_rls_and_views.sql`
 3. `supabase/migrations/003_delete_all_data_and_triggers.sql`
-4. `supabase/seed.sql` (seeds badges and 105 Brain Boost quiz questions)
+4. `supabase/migrations/004_grants.sql`
+5. `supabase/seed.sql` (seeds badges and 105 Brain Boost quiz questions)
 
 To also create the Hackathon Demo User (`demo@swasthsaathi.local`) with dummy-only sample records:
 ```bash

@@ -23,7 +23,8 @@ async function main() {
     { code: 'streak_3', name: '3-Day Streak', description: 'Practiced Brain Boost 3 days in a row', icon: 'flame', xp_threshold: 0 },
     { code: 'streak_7', name: '7-Day Streak', description: 'Practiced Brain Boost 7 days in a row', icon: 'zap', xp_threshold: 0 },
   ];
-  await supabaseAdmin.from('badges').upsert(badges, { onConflict: 'code' });
+  const { error: bErr } = await supabaseAdmin.from('badges').upsert(badges, { onConflict: 'code' });
+  if (bErr) throw bErr;
   console.log(`✅ Upserted ${badges.length} badges`);
 
   // 2. Quiz Questions (105 curated)
