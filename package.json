@@ -1,0 +1,23 @@
+{
+  "name": "swasthsaathi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SwasthSaathi - Multilingual AI health-guidance companion (Agents for Social Good)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "seed": "node backend/scripts/seed-supabase.js",
+    "test:step1": "node backend/scripts/verify-step1.js",
+    "test:step2": "node backend/scripts/verify-step2.js",
+    "test:step4": "node backend/scripts/verify-step4.js",
+    "test:step5": "node backend/scripts/verify-step5.js",
+    "test:step6": "node backend/scripts/verify-step6.js",
+    "test:all": "npm run test:step1 && npm run test:step2 && npm run test:step4 && npm run test:step5 && npm run test:step6"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

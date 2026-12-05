@@ -1,0 +1,380 @@
+[
+  {
+    "id": "paracetamol",
+    "name": "Paracetamol (Acetaminophen)",
+    "aliases": ["paracetamol", "acetaminophen", "dolo", "crocin", "calpol", "pcm"],
+    "category": "Fever & Pain Relief",
+    "purpose": "Commonly used to reduce fever and relieve mild to moderate pain like headache or body ache.",
+    "generalPrecautions": "Do not take multiple cold or pain medicines together without checking if they also contain paracetamol, as too much can stress the liver. Avoid alcohol.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist how long to continue if fever lasts more than 2–3 days."
+  },
+  {
+    "id": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": ["ibuprofen", "brufen", "advil"],
+    "category": "Pain & Inflammation (NSAID)",
+    "purpose": "Helps reduce pain, swelling, and fever.",
+    "generalPrecautions": "Usually taken after food to protect the stomach. Avoid if you have stomach ulcers, kidney problems, or suspected dengue unless your doctor specifically advises.",
+    "askDoctorOrPharmacist": "Confirm with your doctor or pharmacist if this is safe with your stomach, kidneys, or blood pressure."
+  },
+  {
+    "id": "diclofenac",
+    "name": "Diclofenac",
+    "aliases": ["diclofenac", "voveran", "voltaren"],
+    "category": "Pain & Inflammation (NSAID)",
+    "purpose": "Used for joint, muscle, or back pain and swelling.",
+    "generalPrecautions": "Take after meals to reduce stomach upset. Long-term use without supervision can affect stomach and kidneys.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist about safe duration and whether a stomach-protecting medicine is needed."
+  },
+  {
+    "id": "aspirin",
+    "name": "Aspirin",
+    "aliases": ["aspirin", "ecosprin", "disprin"],
+    "category": "Blood Thinner / Pain Relief",
+    "purpose": "Low doses are often prescribed to protect heart and blood vessels; higher doses relieve pain.",
+    "generalPrecautions": "Can irritate the stomach or increase bleeding risk. Never give aspirin to children or teenagers with fever without a doctor's instruction.",
+    "askDoctorOrPharmacist": "Never stop heart-protective aspirin on your own without speaking to your doctor."
+  },
+  {
+    "id": "metformin",
+    "name": "Metformin",
+    "aliases": ["metformin", "glycomet", "glucophage"],
+    "category": "Blood Sugar Management",
+    "purpose": "Helps control blood sugar levels in type 2 diabetes by improving how the body uses insulin.",
+    "generalPrecautions": "Usually taken with or right after meals to prevent mild stomach upset. Stay hydrated and attend regular kidney checks.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist what to do if you miss a meal or feel unusually weak."
+  },
+  {
+    "id": "glimepiride",
+    "name": "Glimepiride",
+    "aliases": ["glimepiride", "amaryl", "glimisave"],
+    "category": "Blood Sugar Management",
+    "purpose": "Helps the pancreas release insulin to lower blood sugar.",
+    "generalPrecautions": "Take on time relative to your meal as written on the prescription; skipping meals after taking it can cause low blood sugar (shakiness, sweating).",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist how to recognize and handle low blood sugar."
+  },
+  {
+    "id": "insulin",
+    "name": "Insulin",
+    "aliases": ["insulin", "mixtard", "lantus", "novorapid", "huminsulin"],
+    "category": "Blood Sugar Management",
+    "purpose": "Replaces or supplements natural insulin to keep blood sugar in a safe range.",
+    "generalPrecautions": "Follow exact meal timing and storage rules (unopened vials in refrigerator, not freezer). Never change units without your doctor.",
+    "askDoctorOrPharmacist": "Ask your nurse, doctor, or pharmacist to verify injection technique and storage."
+  },
+  {
+    "id": "amlodipine",
+    "name": "Amlodipine",
+    "aliases": ["amlodipine", "amlovas", "stamlo", "amlong"],
+    "category": "Blood Pressure",
+    "purpose": "Relaxes blood vessels to help lower high blood pressure and ease the heart's workload.",
+    "generalPrecautions": "Can occasionally cause mild ankle swelling or dizziness when standing quickly. Do not stop suddenly.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist about the best daily time to take it."
+  },
+  {
+    "id": "telmisartan",
+    "name": "Telmisartan",
+    "aliases": ["telmisartan", "telma", "telmikind"],
+    "category": "Blood Pressure",
+    "purpose": "Helps lower blood pressure and protect kidneys and heart.",
+    "generalPrecautions": "Avoid during pregnancy. Stand up slowly if feeling lightheaded; monitor blood pressure and potassium as advised.",
+    "askDoctorOrPharmacist": "Confirm with your doctor if you are pregnant or planning pregnancy."
+  },
+  {
+    "id": "losartan",
+    "name": "Losartan",
+    "aliases": ["losartan", "losar", "repace"],
+    "category": "Blood Pressure",
+    "purpose": "Controls high blood pressure and supports heart and kidney health.",
+    "generalPrecautions": "Avoid during pregnancy and avoid potassium supplements unless your doctor approves.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist how often to check blood pressure."
+  },
+  {
+    "id": "atenolol",
+    "name": "Atenolol",
+    "aliases": ["atenolol", "aten", "betacard"],
+    "category": "Blood Pressure & Heart Rate",
+    "purpose": "Slows heart rate and lowers blood pressure.",
+    "generalPrecautions": "Do not stop abruptly as blood pressure or heart rate can rebound. Can mask fast heartbeat during low blood sugar.",
+    "askDoctorOrPharmacist": "Ask your doctor before stopping or changing timing."
+  },
+  {
+    "id": "atorvastatin",
+    "name": "Atorvastatin",
+    "aliases": ["atorvastatin", "atorva", "lipitor", "tonact"],
+    "category": "Cholesterol Management",
+    "purpose": "Lowers LDL ('bad') cholesterol and helps protect blood vessels and heart.",
+    "generalPrecautions": "Often taken in the evening or at a consistent time daily. Report unusual muscle pain or weakness to your doctor.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist if any routine liver or lipid follow-up is needed."
+  },
+  {
+    "id": "rosuvastatin",
+    "name": "Rosuvastatin",
+    "aliases": ["rosuvastatin", "rosuvas", "crestor"],
+    "category": "Cholesterol Management",
+    "purpose": "Helps lower unhealthy cholesterol and triglycerides.",
+    "generalPrecautions": "Take consistently every day as prescribed; mention unexplained muscle soreness to your doctor.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist about diet pairing and repeat lipid tests."
+  },
+  {
+    "id": "amoxicillin",
+    "name": "Amoxicillin",
+    "aliases": ["amoxicillin", "amox", "mox", "augmentin", "amoxiclav"],
+    "category": "Antibiotic",
+    "purpose": "Treats bacterial infections (does not work for common viral colds).",
+    "generalPrecautions": "Finish the full course prescribed even if you feel better early. Stop and seek urgent help if you get a rash, hives, or swelling.",
+    "askDoctorOrPharmacist": "Tell your doctor or pharmacist immediately if you have ever had a penicillin allergy."
+  },
+  {
+    "id": "azithromycin",
+    "name": "Azithromycin",
+    "aliases": ["azithromycin", "azee", "azithral", "zithromax"],
+    "category": "Antibiotic",
+    "purpose": "Treats certain bacterial respiratory, ear, or throat infections.",
+    "generalPrecautions": "Complete the full prescribed course. May cause mild stomach discomfort.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist if it should be taken apart from antacids."
+  },
+  {
+    "id": "ciprofloxacin",
+    "name": "Ciprofloxacin",
+    "aliases": ["ciprofloxacin", "ciplox", "cifran"],
+    "category": "Antibiotic",
+    "purpose": "Used for specific bacterial infections such as urinary or gut infections.",
+    "generalPrecautions": "Drink plenty of water. Avoid taking at the exact same time as milk, calcium, or iron tablets unless directed; report tendon pain.",
+    "askDoctorOrPharmacist": "Ask your pharmacist about spacing it from calcium, iron, or dairy."
+  },
+  {
+    "id": "cefixime",
+    "name": "Cefixime",
+    "aliases": ["cefixime", "taxim-o", "zifi"],
+    "category": "Antibiotic",
+    "purpose": "Treats bacterial throat, urinary, or ear infections.",
+    "generalPrecautions": "Complete the prescribed course and report severe diarrhea or allergic rash.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist about allergy history before starting."
+  },
+  {
+    "id": "doxycycline",
+    "name": "Doxycycline",
+    "aliases": ["doxycycline", "doxt", "doxy"],
+    "category": "Antibiotic",
+    "purpose": "Treats bacterial infections including certain skin and respiratory infections.",
+    "generalPrecautions": "Swallow with plenty of water while sitting upright and stay upright for 30 minutes to prevent throat irritation. Avoid excess sun exposure.",
+    "askDoctorOrPharmacist": "Not generally used in pregnancy or young children — verify with your doctor."
+  },
+  {
+    "id": "metronidazole",
+    "name": "Metronidazole",
+    "aliases": ["metronidazole", "flagyl", "metrogyl"],
+    "category": "Antibiotic / Antiprotozoal",
+    "purpose": "Treats certain stomach, gut, or dental infections.",
+    "generalPrecautions": "Strictly avoid alcohol while taking this medicine and for 48 hours after finishing, as it can cause severe nausea and flushing.",
+    "askDoctorOrPharmacist": "Ask your pharmacist about taking it with food to ease metallic taste or nausea."
+  },
+  {
+    "id": "pantoprazole",
+    "name": "Pantoprazole",
+    "aliases": ["pantoprazole", "pan", "pan-40", "pan-d", "pantocid"],
+    "category": "Stomach Acid Reducer (PPI)",
+    "purpose": "Reduces stomach acid to relieve acidity, heartburn, or protect the stomach.",
+    "generalPrecautions": "Typically works best when taken 30–60 minutes before breakfast unless your doctor wrote a different timing.",
+    "askDoctorOrPharmacist": "Ask your doctor how long you should continue acid-reducing medicine."
+  },
+  {
+    "id": "omeprazole",
+    "name": "Omeprazole",
+    "aliases": ["omeprazole", "omez", "prilosec"],
+    "category": "Stomach Acid Reducer (PPI)",
+    "purpose": "Lowers excess stomach acid for acidity, reflux, or ulcers.",
+    "generalPrecautions": "Usually taken before the first meal of the day. Swallow capsules whole without crushing.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist if long-term use requires vitamin or mineral checks."
+  },
+  {
+    "id": "antacid",
+    "name": "Liquid Antacid (Gelusil / Digene)",
+    "aliases": ["antacid", "gelusil", "digene", "mucaine"],
+    "category": "Fast Acidity Relief",
+    "purpose": "Neutralizes existing stomach acid for quick relief of heartburn or gas.",
+    "generalPrecautions": "Can interfere with absorption of other medicines if taken at the exact same time.",
+    "askDoctorOrPharmacist": "Ask your pharmacist how many hours to space antacids from other tablets."
+  },
+  {
+    "id": "domperidone",
+    "name": "Domperidone",
+    "aliases": ["domperidone", "domstal", "vomistop"],
+    "category": "Nausea & Vomiting",
+    "purpose": "Helps control nausea, vomiting, and upper stomach fullness.",
+    "generalPrecautions": "Use only for the shortest duration advised by your doctor, especially if you have heart rhythm conditions.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist if nausea lasts more than 24–48 hours."
+  },
+  {
+    "id": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": ["ondansetron", "ondem", "emeset", "zofran"],
+    "category": "Nausea & Vomiting",
+    "purpose": "Prevents and relieves nausea and vomiting.",
+    "generalPrecautions": "May cause mild headache or constipation. Stay hydrated with small sips of water or ORS.",
+    "askDoctorOrPharmacist": "Seek medical care if unable to keep fluids down."
+  },
+  {
+    "id": "cetirizine",
+    "name": "Cetirizine",
+    "aliases": ["cetirizine", "cetzine", "okacet", "zyrtec"],
+    "category": "Allergy Relief (Antihistamine)",
+    "purpose": "Relieves sneezing, runny nose, itchy eyes, and skin allergy hives.",
+    "generalPrecautions": "Can cause mild drowsiness in some people; be cautious when driving or operating machinery.",
+    "askDoctorOrPharmacist": "Ask your pharmacist if a non-drowsy daytime option is preferable."
+  },
+  {
+    "id": "levocetirizine",
+    "name": "Levocetirizine",
+    "aliases": ["levocetirizine", "levocet", "xyzal", "teczine"],
+    "category": "Allergy Relief (Antihistamine)",
+    "purpose": "Reduces allergy symptoms such as sneezing, itching, and hives.",
+    "generalPrecautions": "Usually taken in the evening; may cause mild sleepiness.",
+    "askDoctorOrPharmacist": "Verify with your doctor if you have kidney disease."
+  },
+  {
+    "id": "montelukast",
+    "name": "Montelukast",
+    "aliases": ["montelukast", "montair", "montair-lc", "singulair"],
+    "category": "Airway & Allergy Control",
+    "purpose": "Helps prevent wheezing, asthma flare-ups, and seasonal allergies.",
+    "generalPrecautions": "It is a daily controller medicine, NOT for sudden asthma attacks. Report mood or sleep changes to your doctor.",
+    "askDoctorOrPharmacist": "Ask your doctor what inhaler to keep for sudden breathing trouble."
+  },
+  {
+    "id": "salbutamol",
+    "name": "Salbutamol (Albuterol) Inhaler",
+    "aliases": ["salbutamol", "albuterol", "asthalin", "ventolin"],
+    "category": "Quick-Relief Bronchodilator",
+    "purpose": "Quickly opens tight airways during wheezing or shortness of breath.",
+    "generalPrecautions": "Can cause brief shakiness or fast heartbeat. If you need it more often than usual, your airways may need a doctor's review.",
+    "askDoctorOrPharmacist": "Ask your doctor or pharmacist to demonstrate proper inhaler or spacer technique."
+  },
+  {
+    "id": "budesonide",
+    "name": "Budesonide Inhaler / Nebulizer",
+    "aliases": ["budesonide", "budecort", "foracort", "pulmicort"],
+    "category": "Airway Controller",
+    "purpose": "Reduces ongoing airway swelling to prevent asthma flare-ups.",
+    "generalPrecautions": "Rinse your mouth with water and spit after every use to prevent mouth thrush.",
+    "askDoctorOrPharmacist": "Ask your doctor how to clean your inhaler or spacer."
+  },
+  {
+    "id": "ors",
+    "name": "Oral Rehydration Salts (ORS)",
+    "aliases": ["ors", "electral", "oral rehydration salts", "rehydration"],
+    "category": "Hydration & Electrolytes",
+    "purpose": "Replaces water and essential salts lost during diarrhea, vomiting, or heat exhaustion.",
+    "generalPrecautions": "Mix the packet in the exact amount of clean drinking water printed on the sachet (usually 1 liter for standard WHO packets). Do not boil after mixing.",
+    "askDoctorOrPharmacist": "Seek urgent medical help if signs of severe dehydration appear (dry mouth, sunken eyes, very little urine, or drowsiness)."
+  },
+  {
+    "id": "zinc",
+    "name": "Zinc Sulfate",
+    "aliases": ["zinc", "zinc sulfate", "zinconia"],
+    "category": "Mineral Supplement",
+    "purpose": "Supports recovery during diarrhea in children and helps immune health.",
+    "generalPrecautions": "Can cause mild nausea if taken on an empty stomach.",
+    "askDoctorOrPharmacist": "Confirm the printed duration and preparation with your doctor or ASHA/health worker."
+  },
+  {
+    "id": "iron_folic_acid",
+    "name": "Iron + Folic Acid (IFA)",
+    "aliases": ["iron", "ferrous sulfate", "ferrous ascorbate", "folic acid", "ifa", "autrin", "dexorange"],
+    "category": "Blood & Nutrition Supplement",
+    "purpose": "Helps rebuild iron stores and support healthy hemoglobin and red blood cells.",
+    "generalPrecautions": "May turn stools dark green or black (this is harmless). Avoid taking with tea, coffee, or milk; vitamin C/lemon water helps absorption.",
+    "askDoctorOrPharmacist": "Keep iron tablets safely out of reach of young children."
+  },
+  {
+    "id": "calcium_vitd",
+    "name": "Calcium + Vitamin D3",
+    "aliases": ["calcium", "shelcal", "cipcal", "calcium carbonate"],
+    "category": "Bone Health Supplement",
+    "purpose": "Supports bone and tooth strength, especially when diet or sunlight is low.",
+    "generalPrecautions": "Do not take at the exact same time as iron tablets or thyroid medicine, as calcium blocks their absorption.",
+    "askDoctorOrPharmacist": "Ask your pharmacist how to space calcium from other daily pills."
+  },
+  {
+    "id": "vitamin_d3",
+    "name": "Vitamin D3 (Cholecalciferol)",
+    "aliases": ["vitamin d3", "cholecalciferol", "uprise d3", "arachitol"],
+    "category": "Vitamin Supplement",
+    "purpose": "Corrects low Vitamin D levels for healthy bones and muscles.",
+    "generalPrecautions": "Often prescribed weekly or monthly; check the printed schedule carefully so you do not take a weekly sachet daily by mistake.",
+    "askDoctorOrPharmacist": "Double-check whether your prescription says daily or once-a-week."
+  },
+  {
+    "id": "vitamin_b12",
+    "name": "Vitamin B12 / Methylcobalamin",
+    "aliases": ["methylcobalamin", "mecobalamin", "vitamin b12", "neurobion"],
+    "category": "Nerve & Blood Vitamin",
+    "purpose": "Supports nerve health, energy, and red blood cell formation.",
+    "generalPrecautions": "Usually gentle on the stomach; follow the printed duration.",
+    "askDoctorOrPharmacist": "Ask your doctor when to recheck B12 levels."
+  },
+  {
+    "id": "albendazole",
+    "name": "Albendazole",
+    "aliases": ["albendazole", "zentel", "bandy"],
+    "category": "Deworming Medicine",
+    "purpose": "Treats intestinal worm infections.",
+    "generalPrecautions": "Avoid during early pregnancy unless directed by a doctor.",
+    "askDoctorOrPharmacist": "Ask your doctor or health worker whether family members also need screening."
+  },
+  {
+    "id": "levothyroxine",
+    "name": "Levothyroxine",
+    "aliases": ["levothyroxine", "thyronorm", "eltroxin", "thyrox"],
+    "category": "Thyroid Hormone",
+    "purpose": "Replaces missing thyroid hormone when the thyroid gland is underactive.",
+    "generalPrecautions": "Take on an empty stomach with plain water first thing in the morning, and wait 30–60 minutes before breakfast, tea, coffee, calcium, or iron.",
+    "askDoctorOrPharmacist": "Never change your strength without a TSH test and doctor's review."
+  },
+  {
+    "id": "prednisolone",
+    "name": "Prednisolone",
+    "aliases": ["prednisolone", "wysolone", "omnacortil"],
+    "category": "Steroid (Anti-inflammatory)",
+    "purpose": "Reduces severe inflammation, allergy flare-ups, or breathing swelling.",
+    "generalPrecautions": "Take with food. If prescribed for more than a few days, follow the doctor's tapering schedule and do not stop abruptly.",
+    "askDoctorOrPharmacist": "Tell your doctor if you have diabetes or high blood pressure."
+  },
+  {
+    "id": "cough_syrup",
+    "name": "Cough Syrup (Dextromethorphan / Ambroxol)",
+    "aliases": ["cough syrup", "dextromethorphan", "ambroxol", "ascoril", "benadryl", "grilinctus"],
+    "category": "Cough Relief",
+    "purpose": "Soothes dry cough or helps loosen mucus in wet cough depending on ingredients.",
+    "generalPrecautions": "Use the measuring cap provided, not a kitchen spoon. Avoid giving over-the-counter cough syrups to young children without a doctor's advice.",
+    "askDoctorOrPharmacist": "Ask your pharmacist whether the syrup is for dry cough or wet/mucus cough."
+  },
+  {
+    "id": "clotrimazole",
+    "name": "Clotrimazole Cream",
+    "aliases": ["clotrimazole", "candid", "canesten"],
+    "category": "Topical Antifungal",
+    "purpose": "Treats fungal skin infections such as ringworm or athlete's foot.",
+    "generalPrecautions": "For external skin use only. Keep the skin clean and dry, and continue for the full prescribed duration even after itching stops.",
+    "askDoctorOrPharmacist": "Avoid steroid combination creams unless prescribed by a qualified doctor."
+  },
+  {
+    "id": "mupirocin",
+    "name": "Mupirocin Ointment",
+    "aliases": ["mupirocin", "t-bact", "bactroban"],
+    "category": "Topical Antibiotic",
+    "purpose": "Treats localized bacterial skin infections.",
+    "generalPrecautions": "For external use only; wash hands before and after applying.",
+    "askDoctorOrPharmacist": "See a doctor if redness spreads or fever develops."
+  },
+  {
+    "id": "folic_acid",
+    "name": "Folic Acid",
+    "aliases": ["folic acid", "folvite", "vitamin b9"],
+    "category": "Vitamin Supplement",
+    "purpose": "Supports healthy red blood cells and healthy baby development during pregnancy.",
+    "generalPrecautions": "Generally well tolerated; take consistently as advised.",
+    "askDoctorOrPharmacist": "Ask your doctor whether you need B12 checked alongside folic acid."
+  }
+]

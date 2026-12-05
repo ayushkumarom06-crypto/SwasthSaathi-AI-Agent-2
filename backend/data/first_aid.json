@@ -1,0 +1,258 @@
+[
+  {
+    "id": "burns",
+    "topic": "Minor & Moderate Burns",
+    "aliases": ["burn", "burns", "scald", "hot water", "fire", "jalna"],
+    "summary": "Cool the burn gently with clean running water and protect the skin. Never apply toothpaste, butter, oil, or ice.",
+    "steps": [
+      "Move the person safely away from heat, fire, or hot liquid.",
+      "Hold the burned area under cool (not ice-cold) running tap water for 15 to 20 minutes.",
+      "Gently remove rings, watches, or tight clothing near the burn before swelling starts, unless stuck to skin.",
+      "Cover loosely with a clean, non-stick cloth or sterile gauze.",
+      "Give small sips of clean water if the person is awake and thirsty."
+    ],
+    "doNotDo": [
+      "Do NOT put toothpaste, ghee, butter, oil, turmeric, or ice on a burn.",
+      "Do NOT pop blisters or peel off stuck clothing."
+    ],
+    "callEmergencyTriggers": [
+      "Burn on the face, hands, feet, groin, or over a major joint",
+      "Burn larger than the size of the person's palm",
+      "Skin looks white, charred, or leathery, or the burn was caused by electricity or chemicals",
+      "Person inhaled smoke or has trouble breathing"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 (India) or your local emergency number immediately if any trigger applies."
+  },
+  {
+    "id": "cuts_bleeding",
+    "topic": "Cuts & Bleeding",
+    "aliases": ["cut", "cuts", "bleeding", "wound", "gash", "khoon"],
+    "summary": "Clean small cuts with clean water and stop bleeding with firm, steady pressure using a clean cloth.",
+    "steps": [
+      "Wash your hands or wear clean gloves before touching the wound if possible.",
+      "Press a clean cloth or sterile gauze firmly and steadily directly onto the bleeding spot for 10–15 minutes.",
+      "If safe and no broken bone is suspected, raise the injured limb slightly above heart level.",
+      "For minor cuts once bleeding stops, rinse gently with clean running water and cover with a clean bandage.",
+      "Check if a tetanus booster is needed for dirty or deep cuts."
+    ],
+    "doNotDo": [
+      "Do NOT remove the first cloth if blood soaks through — place another clean cloth on top and keep pressing.",
+      "Do NOT pack coffee powder, ash, or mud onto a wound."
+    ],
+    "callEmergencyTriggers": [
+      "Blood spurting out or soaking through bandages after 10–15 minutes of firm pressure",
+      "Deep gaping cut or object stuck inside the wound (do not pull the object out)",
+      "Person looks pale, dizzy, confused, or faints"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 (India) or go to the nearest emergency hospital immediately for heavy bleeding."
+  },
+  {
+    "id": "fainting",
+    "topic": "Fainting / Dizziness",
+    "aliases": ["faint", "fainting", "dizzy", "blackout", "chakkar", "behosh"],
+    "summary": "Help the person lie flat, loosen tight clothing, and check breathing.",
+    "steps": [
+      "Help the person lie down flat on their back in a safe, airy place.",
+      "If there is no injury, gently raise their legs about 12 inches (on a pillow or folded bag) to help blood flow to the brain.",
+      "Loosen tight collars, belts, or scarves and keep crowds back for fresh air.",
+      "Once fully awake, let them rest for 10–15 minutes before sitting up slowly and offering sips of water."
+    ],
+    "doNotDo": [
+      "Do NOT splash water onto an unconscious person's mouth or force them to drink while drowsy.",
+      "Do NOT make them stand up right away."
+    ],
+    "callEmergencyTriggers": [
+      "Person does not wake up within 1–2 minutes",
+      "Not breathing normally or no response when tapped",
+      "Chest pain, irregular heartbeat, seizure, head injury from falling, or fainting during pregnancy"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 immediately if the person stays unresponsive or is not breathing normally."
+  },
+  {
+    "id": "choking",
+    "topic": "Choking (Blocked Airway)",
+    "aliases": ["choking", "choke", "food stuck", "can't cough", "gala"],
+    "summary": "If a person cannot cough, speak, or breathe, act immediately with back blows and abdominal thrusts.",
+    "steps": [
+      "Ask 'Are you choking?' If they can cough forcefully, encourage them to keep coughing.",
+      "If they CANNOT cough, speak, or breathe: stand behind them, lean them forward, and give 5 firm back blows between the shoulder blades with the heel of your hand.",
+      "If still blocked, give 5 abdominal thrusts (Heimlich): place a fist just above the belly button, grasp it with the other hand, and pull inward and upward.",
+      "Alternate 5 back blows and 5 abdominal thrusts until the object comes out or emergency help arrives.",
+      "For a baby under 1 year: NEVER do abdominal thrusts; give 5 gentle-firm back slaps face-down on your forearm, then 5 two-finger chest thrusts."
+    ],
+    "doNotDo": [
+      "Do NOT blindly put fingers down the throat if you cannot clearly see the object.",
+      "Do NOT slap someone's back while they are sitting upright and able to cough strongly."
+    ],
+    "callEmergencyTriggers": [
+      "Person cannot breathe, turns bluish, or becomes unconscious",
+      "Choking persists after the first cycle of back blows"
+    ],
+    "emergencyNumberNote": "Have someone call 108 / 112 immediately while you begin back blows/thrusts."
+  },
+  {
+    "id": "fever",
+    "topic": "High Fever Comfort & Monitoring",
+    "aliases": ["fever", "high fever", "bukhar", "temperature"],
+    "summary": "Keep the person hydrated and comfortable in light clothing while watching carefully for warning signs.",
+    "steps": [
+      "Rest in a cool, airy room with a single light sheet (do not wrap in heavy blankets if sweating/hot).",
+      "Offer frequent small sips of clean water, ORS, coconut water, or light soup.",
+      "Apply a lukewarm (not ice-cold) damp cloth to the forehead or wipe arms/legs gently.",
+      "Check temperature every few hours and consult a doctor if fever lasts beyond 2–3 days."
+    ],
+    "doNotDo": [
+      "Do NOT sponge with ice water or rubbing alcohol.",
+      "Do NOT give aspirin to children or teenagers with fever."
+    ],
+    "callEmergencyTriggers": [
+      "Baby under 3 months with any fever (38°C / 100.4°F or higher)",
+      "Fever with stiff neck, severe headache, confusion, rash, fits/seizures, or trouble breathing",
+      "Very little urine, sunken eyes, or inability to keep fluids down"
+    ],
+    "emergencyNumberNote": "Seek urgent clinic or hospital care (108 / 112) immediately if warning signs appear."
+  },
+  {
+    "id": "heatstroke",
+    "topic": "Heat Exhaustion & Heatstroke",
+    "aliases": ["heatstroke", "heat stroke", "sunstroke", "loo", "overheated"],
+    "summary": "Move the person to shade immediately and cool their body fast while giving fluids if alert.",
+    "steps": [
+      "Move the person out of the sun into shade or an air-conditioned / fan-cooled room.",
+      "Remove extra outer layers of clothing.",
+      "Cool the skin rapidly with wet cloths, spraying cool water, and fanning continuously; place cool packs at neck, armpits, and groin.",
+      "If fully awake and not vomiting, give cool water or ORS slowly."
+    ],
+    "doNotDo": [
+      "Do NOT give drinks if the person is confused, drowsy, or vomiting.",
+      "Do NOT leave the person unattended."
+    ],
+    "callEmergencyTriggers": [
+      "Confusion, slurred speech, staggering, fainting, or seizures",
+      "Hot, dry or flushed skin with very high body temperature",
+      "No improvement after 20–30 minutes of cooling"
+    ],
+    "emergencyNumberNote": "Heatstroke is a life-threatening emergency — call 108 / 112 immediately while cooling the person."
+  },
+  {
+    "id": "snakebite",
+    "topic": "Snakebite First Aid",
+    "aliases": ["snakebite", "snake bite", "saap", "bite"],
+    "summary": "Keep the person completely calm and still, immobilize the bitten limb, and reach a hospital with anti-venom urgently.",
+    "steps": [
+      "Move safely away from the snake; do NOT try to catch or kill it (a quick safe photo from afar only if zero risk).",
+      "Keep the person lying still and calm — movement speeds up venom spread.",
+      "Remove rings, bangles, watches, or tight shoes on the bitten limb before swelling begins.",
+      "Gently immobilize the bitten arm or leg with a splint at or slightly below heart level.",
+      "Transport immediately to the nearest government hospital or facility equipped with anti-snake venom (ASV)."
+    ],
+    "doNotDo": [
+      "Do NOT cut the wound, suck out venom, or apply a tight tourniquet/rope.",
+      "Do NOT waste time on traditional remedies, herbs, or chanting — get to a hospital fast."
+    ],
+    "callEmergencyTriggers": [
+      "EVERY snakebite should be treated as an urgent hospital emergency immediately"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 immediately and head to the nearest District Hospital / CHC with anti-venom."
+  },
+  {
+    "id": "nosebleed",
+    "topic": "Nosebleed",
+    "aliases": ["nosebleed", "nose bleed", "nakseer"],
+    "summary": "Sit upright, lean slightly forward (not backward), and pinch the soft lower part of the nose.",
+    "steps": [
+      "Sit upright and lean slightly forward so blood drains out rather than down the throat.",
+      "Pinch the soft lower part of the nose firmly against the bone for 10–15 minutes continuously while breathing through the mouth.",
+      "Place a cool damp cloth on the bridge of the nose or back of the neck."
+    ],
+    "doNotDo": [
+      "Do NOT tilt the head backward — swallowing blood can cause vomiting.",
+      "Do NOT stuff tissue deeply inside the nostril or keep releasing pressure every minute to check."
+    ],
+    "callEmergencyTriggers": [
+      "Bleeding continues after 20 minutes of firm pinching",
+      "Started after a serious head or face injury",
+      "Feeling dizzy, faint, or taking blood-thinning medicines"
+    ],
+    "emergencyNumberNote": "Seek urgent care or call 108 / 112 if bleeding does not stop after 20 minutes."
+  },
+  {
+    "id": "fracture_sprain",
+    "topic": "Suspected Fracture or Sprain",
+    "aliases": ["fracture", "broken bone", "sprain", "twisted ankle", "haddi"],
+    "summary": "Keep the injured joint or bone completely still, support it gently, and avoid forceful movement.",
+    "steps": [
+      "Keep the injured limb still and supported in the position found.",
+      "Apply a cold pack wrapped in a cloth for 15–20 minutes to ease swelling.",
+      "If transporting, support above and below the injury with a padded board or folded magazine."
+    ],
+    "doNotDo": [
+      "Do NOT try to pull, massage, or push a bent bone back into place.",
+      "Do NOT move someone with suspected neck or spine injury unless in immediate danger."
+    ],
+    "callEmergencyTriggers": [
+      "Bone poking through skin or limb looks visibly crooked/deformed",
+      "Numbness, coldness, or pale/blue fingers or toes below the injury",
+      "Suspected neck, back, or hip injury"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 immediately for suspected spine/hip injuries or open fractures."
+  },
+  {
+    "id": "poisoning",
+    "topic": "Suspected Poisoning or Chemical Ingestion",
+    "aliases": ["poison", "poisoning", "pesticide", "cleaner", "overdose", "zeher"],
+    "summary": "Do NOT induce vomiting. Call emergency services immediately and keep the container label to show doctors.",
+    "steps": [
+      "Call emergency services (108 / 112) immediately.",
+      "If poison is on skin or eyes, rinse continuously with clean running water for 15–20 minutes.",
+      "Keep the bottle, packet, or medicine strip to show the emergency team exactly what was swallowed.",
+      "If the person is unconscious but breathing, place them carefully on their side."
+    ],
+    "doNotDo": [
+      "Do NOT force the person to vomit or give salt water, milk, or home remedies unless poison control/a doctor tells you to."
+    ],
+    "callEmergencyTriggers": [
+      "ANY suspected poisoning, pesticide exposure, or medicine overdose is an immediate emergency"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 immediately."
+  },
+  {
+    "id": "seizures",
+    "topic": "Seizure / Fits",
+    "aliases": ["seizure", "fits", "convulsion", "epilepsy", "daura"],
+    "summary": "Protect the person's head, turn them gently on their side once shaking stops, and time the seizure.",
+    "steps": [
+      "Stay calm and clear sharp or hard objects away from the person.",
+      "Place something soft (folded jacket/cloth) under their head.",
+      "Gently roll them onto one side (recovery position) to keep the airway clear.",
+      "Time how long the seizure lasts and stay with them until fully alert."
+    ],
+    "doNotDo": [
+      "Do NOT hold them down or put anything (spoon, cloth, water, onion, shoe) in their mouth or nose."
+    ],
+    "callEmergencyTriggers": [
+      "Seizure lasts longer than 5 minutes",
+      "A second seizure starts immediately without waking up",
+      "First-ever seizure, injury during seizure, pregnancy, or trouble breathing afterward"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 immediately if a seizure lasts over 5 minutes or repeats."
+  },
+  {
+    "id": "electric_shock",
+    "topic": "Electric Shock",
+    "aliases": ["electric shock", "shock", "current", "bijli"],
+    "summary": "Turn off the power source BEFORE touching the person. Never touch someone still connected to live electricity.",
+    "steps": [
+      "Switch off the main power supply or unplug the appliance safely.",
+      "If power cannot be switched off immediately, push the wire away using a completely dry wooden stick or plastic object while standing on dry rubber/wood.",
+      "Once safe, check breathing and responsiveness and treat any burns gently."
+    ],
+    "doNotDo": [
+      "Do NOT touch the person with bare hands or wet objects while power is still on."
+    ],
+    "callEmergencyTriggers": [
+      "Every significant electric shock requires urgent medical evaluation (108 / 112) even if the person looks fine outside"
+    ],
+    "emergencyNumberNote": "Call 108 / 112 immediately after ensuring the area is electrically safe."
+  }
+]

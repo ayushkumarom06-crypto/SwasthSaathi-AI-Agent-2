@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #7C5CFC;
+  --color-secondary: #14B8A6;
+  --color-accent-yellow: #FFC83D;
+  --color-accent-coral: #FF6B8B;
+  --color-bg: #FFF9F2;
+  --color-surface: rgba(255, 255, 255, 0.86);
+  --color-surface-solid: #FFFFFF;
+  --color-text: #1E1B3A;
+  --color-text-muted: #5A557A;
+  --color-border: rgba(124, 92, 252, 0.14);
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --shadow-soft: 0 12px 32px -8px rgba(124, 92, 252, 0.16);
+  --shadow-teal: 0 12px 28px -8px rgba(20, 184, 166, 0.18);
+}
+
+.dark {
+  --color-bg: #14122B;
+  --color-surface: rgba(31, 28, 61, 0.85);
+  --color-surface-solid: #1F1C3D;
+  --color-text: #F8F7FF;
+  --color-text-muted: #B6B1D6;
+  --color-border: rgba(167, 139, 250, 0.2);
+  --shadow-soft: 0 14px 36px -8px rgba(0, 0, 0, 0.55);
+  --shadow-teal: 0 14px 32px -8px rgba(20, 184, 166, 0.25);
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Baloo 2', cursive, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.glass-card {
+  background: var(--color-surface);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #7C5CFC 0%, #5B43D6 45%, #14B8A6 100%);
+}
+
+.btn-primary-gradient {
+  background: linear-gradient(135deg, #7C5CFC 0%, #14B8A6 100%);
+  color: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 10px 24px -6px rgba(124, 92, 252, 0.45);
+}
+
+.heading-gradient {
+  background: linear-gradient(135deg, #7C5CFC 0%, #14B8A6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Accessibility: Reduce Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

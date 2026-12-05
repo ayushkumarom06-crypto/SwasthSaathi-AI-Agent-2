@@ -1,0 +1,487 @@
+[
+  {
+    "id": "hb",
+    "testName": "Hemoglobin (Hb)",
+    "aliases": ["hb", "hgb", "haemoglobin", "hemoglobin"],
+    "unit": "g/dL",
+    "ranges": {
+      "adult_male": { "min": 13.0, "max": 17.0, "borderlineLow": 12.0, "borderlineHigh": 17.5 },
+      "adult_female": { "min": 12.0, "max": 15.5, "borderlineLow": 11.0, "borderlineHigh": 16.0 },
+      "child": { "min": 11.0, "max": 14.5, "borderlineLow": 10.5, "borderlineHigh": 15.0 },
+      "senior": { "min": 12.0, "max": 16.5, "borderlineLow": 11.0, "borderlineHigh": 17.0 },
+      "default": { "min": 12.0, "max": 16.5, "borderlineLow": 11.0, "borderlineHigh": 17.0 }
+    },
+    "plainMeaning": "Hemoglobin carries oxygen from your lungs to the rest of your body.",
+    "lowNote": "A lower number can happen with tiredness, low iron, or nutritional gaps. A doctor can check the exact reason.",
+    "highNote": "A higher number can sometimes happen from dehydration or living at high altitude. Ask your doctor.",
+    "questionsForDoctor": ["Could nutrition or iron levels explain my hemoglobin result?", "Do I need any follow-up blood check?"]
+  },
+  {
+    "id": "rbc",
+    "testName": "Red Blood Cell Count (RBC)",
+    "aliases": ["rbc", "red blood cells", "erythrocytes"],
+    "unit": "million/mcL",
+    "ranges": {
+      "adult_male": { "min": 4.5, "max": 5.9 },
+      "adult_female": { "min": 4.0, "max": 5.2 },
+      "default": { "min": 4.0, "max": 5.8 }
+    },
+    "plainMeaning": "Counts the red cells that carry oxygen through your blood.",
+    "lowNote": "Lower counts are often checked alongside hemoglobin.",
+    "highNote": "Higher counts may reflect fluid levels or other factors your doctor can review.",
+    "questionsForDoctor": ["How does my RBC count compare with my hemoglobin?"]
+  },
+  {
+    "id": "wbc",
+    "testName": "White Blood Cell Count (WBC / TLC)",
+    "aliases": ["wbc", "tlc", "total leukocyte count", "leukocytes", "white blood cells"],
+    "unit": "cells/mcL",
+    "ranges": {
+      "default": { "min": 4000, "max": 11000, "borderlineLow": 3500, "borderlineHigh": 12000 }
+    },
+    "plainMeaning": "White blood cells are part of your body's natural defense against infections.",
+    "lowNote": "A lower count can occur after certain viral illnesses or medicines.",
+    "highNote": "A higher count often means your body is actively fighting an infection or inflammation.",
+    "questionsForDoctor": ["Does my WBC count suggest my body is fighting an infection?"]
+  },
+  {
+    "id": "platelets",
+    "testName": "Platelet Count",
+    "aliases": ["platelets", "plt", "thrombocytes"],
+    "unit": "lakhs/mcL (x10^5/uL) or /mcL",
+    "ranges": {
+      "default": { "min": 150000, "max": 450000, "borderlineLow": 120000, "borderlineHigh": 500000 }
+    },
+    "plainMeaning": "Platelets help your blood clot and stop bleeding when you get a cut.",
+    "lowNote": "Lower platelets can happen with fevers like dengue or viral infections and should be checked promptly by a doctor.",
+    "highNote": "Higher platelets can occur during recovery or inflammation.",
+    "questionsForDoctor": ["Do my platelet levels need monitoring or a repeat test?"]
+  },
+  {
+    "id": "hematocrit",
+    "testName": "Hematocrit (PCV)",
+    "aliases": ["hematocrit", "hct", "pcv", "packed cell volume"],
+    "unit": "%",
+    "ranges": {
+      "adult_male": { "min": 40, "max": 52 },
+      "adult_female": { "min": 36, "max": 46 },
+      "default": { "min": 36, "max": 50 }
+    },
+    "plainMeaning": "Shows how much of your blood volume is made up of red blood cells.",
+    "lowNote": "Often moves together with hemoglobin.",
+    "highNote": "Can rise if you are dehydrated.",
+    "questionsForDoctor": ["Is my hematocrit in line with my hydration and hemoglobin?"]
+  },
+  {
+    "id": "mcv",
+    "testName": "Mean Corpuscular Volume (MCV)",
+    "aliases": ["mcv"],
+    "unit": "fL",
+    "ranges": {
+      "default": { "min": 80, "max": 100 }
+    },
+    "plainMeaning": "Measures the average size of your red blood cells.",
+    "lowNote": "Smaller red blood cells can sometimes be linked to low iron.",
+    "highNote": "Larger red blood cells can sometimes be linked to low vitamin B12 or folate.",
+    "questionsForDoctor": ["Does my MCV suggest checking iron or vitamin B12?"]
+  },
+  {
+    "id": "esr",
+    "testName": "ESR (Erythrocyte Sedimentation Rate)",
+    "aliases": ["esr", "sed rate"],
+    "unit": "mm/hr",
+    "ranges": {
+      "adult_male": { "min": 0, "max": 15 },
+      "adult_female": { "min": 0, "max": 20 },
+      "default": { "min": 0, "max": 20 }
+    },
+    "plainMeaning": "A general sign of whether there is swelling or inflammation in the body.",
+    "lowNote": "Low values are usually not a concern.",
+    "highNote": "Higher values point to inflammation or infection somewhere in the body; it is not specific to one condition.",
+    "questionsForDoctor": ["What could be causing an elevated ESR alongside my symptoms?"]
+  },
+  {
+    "id": "crp",
+    "testName": "C-Reactive Protein (CRP)",
+    "aliases": ["crp", "c-reactive protein", "hs-crp"],
+    "unit": "mg/L",
+    "ranges": {
+      "default": { "min": 0, "max": 10, "borderlineHigh": 15 }
+    },
+    "plainMeaning": "Measures active inflammation in the body.",
+    "lowNote": "Low levels mean little or no active inflammation.",
+    "highNote": "Higher levels mean the body is responding to an infection or inflammation.",
+    "questionsForDoctor": ["What next step helps identify the source of inflammation?"]
+  },
+  {
+    "id": "fbs",
+    "testName": "Fasting Blood Sugar (Glucose)",
+    "aliases": ["fasting blood sugar", "fbs", "fasting glucose", "blood sugar fasting", "glucose fasting"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 70, "max": 99, "borderlineHigh": 125 }
+    },
+    "plainMeaning": "Shows your blood sugar level after not eating for at least 8 hours.",
+    "lowNote": "Below 70 mg/dL is low blood sugar and can cause shakiness or dizziness.",
+    "highNote": "100–125 mg/dL is borderline; 126 mg/dL or higher should be discussed with a doctor.",
+    "questionsForDoctor": ["Should we repeat a fasting glucose or check HbA1c?", "What food and activity habits help keep my blood sugar steady?"]
+  },
+  {
+    "id": "ppbs",
+    "testName": "Post-Prandial Blood Sugar (PPBS)",
+    "aliases": ["ppbs", "post prandial blood sugar", "pp glucose", "after meal sugar"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 70, "max": 140, "borderlineHigh": 199 }
+    },
+    "plainMeaning": "Shows your blood sugar level 2 hours after starting a meal.",
+    "lowNote": "Low levels may cause weakness or sweating.",
+    "highNote": "Higher after-meal sugar indicates how your body handles food carbohydrates.",
+    "questionsForDoctor": ["Are my after-meal sugar levels within the target you recommend for me?"]
+  },
+  {
+    "id": "rbs",
+    "testName": "Random Blood Sugar (RBS)",
+    "aliases": ["rbs", "random glucose", "random blood sugar"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 70, "max": 140, "borderlineHigh": 199 }
+    },
+    "plainMeaning": "Blood sugar measured at any time of day regardless of meals.",
+    "lowNote": "Low values need prompt attention if you feel dizzy or sweaty.",
+    "highNote": "Values at or above 200 mg/dL need a doctor's evaluation.",
+    "questionsForDoctor": ["Should I do a fasting sugar or HbA1c test?"]
+  },
+  {
+    "id": "hba1c",
+    "testName": "HbA1c (Glycated Hemoglobin)",
+    "aliases": ["hba1c", "a1c", "glycated hemoglobin"],
+    "unit": "%",
+    "ranges": {
+      "default": { "min": 4.0, "max": 5.6, "borderlineHigh": 6.4 }
+    },
+    "plainMeaning": "Shows your average blood sugar over the past 2 to 3 months.",
+    "lowNote": "Values below 4% are uncommon and worth mentioning to your doctor.",
+    "highNote": "5.7%–6.4% is a borderline range; 6.5% or higher should be reviewed with a doctor.",
+    "questionsForDoctor": ["What HbA1c target is safest for my age and health?", "How often should I recheck HbA1c?"]
+  },
+  {
+    "id": "total_cholesterol",
+    "testName": "Total Cholesterol",
+    "aliases": ["total cholesterol", "cholesterol"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 120, "max": 199, "borderlineHigh": 239 }
+    },
+    "plainMeaning": "Total amount of cholesterol fats circulating in your blood.",
+    "lowNote": "Very low levels are uncommon; ask your doctor if relevant.",
+    "highNote": "Higher cholesterol over time can affect heart and blood vessel health.",
+    "questionsForDoctor": ["How do my HDL and LDL numbers look together with total cholesterol?"]
+  },
+  {
+    "id": "ldl",
+    "testName": "LDL Cholesterol",
+    "aliases": ["ldl", "ldl cholesterol", "bad cholesterol"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 0, "max": 99, "borderlineHigh": 159 }
+    },
+    "plainMeaning": "Often called 'less helpful' cholesterol because high amounts can build up in blood vessels.",
+    "lowNote": "Lower LDL is generally protective for heart health.",
+    "highNote": "Higher LDL is often managed with diet, physical activity, or medicines if your doctor advises.",
+    "questionsForDoctor": ["What LDL goal do you recommend based on my overall heart risk?"]
+  },
+  {
+    "id": "hdl",
+    "testName": "HDL Cholesterol",
+    "aliases": ["hdl", "hdl cholesterol", "good cholesterol"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 40, "max": 90, "borderlineLow": 35 }
+    },
+    "plainMeaning": "Often called 'helpful' cholesterol because it helps clear extra cholesterol from the blood.",
+    "lowNote": "Low HDL can sometimes be improved with regular walking and healthy fats.",
+    "highNote": "Higher HDL is usually helpful.",
+    "questionsForDoctor": ["What daily habits can help support my HDL level?"]
+  },
+  {
+    "id": "triglycerides",
+    "testName": "Triglycerides",
+    "aliases": ["triglycerides", "tg", "trigs"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 0, "max": 149, "borderlineHigh": 199 }
+    },
+    "plainMeaning": "A type of fat in the blood that comes from extra calories and sugary or fried foods.",
+    "lowNote": "Low values are generally fine.",
+    "highNote": "Higher triglycerides can respond well to reducing sweets, refined carbs, and alcohol.",
+    "questionsForDoctor": ["Was this test done fasting, and what diet changes would help most?"]
+  },
+  {
+    "id": "creatinine",
+    "testName": "Serum Creatinine",
+    "aliases": ["creatinine", "serum creatinine", "s. creatinine"],
+    "unit": "mg/dL",
+    "ranges": {
+      "adult_male": { "min": 0.7, "max": 1.3 },
+      "adult_female": { "min": 0.6, "max": 1.1 },
+      "default": { "min": 0.6, "max": 1.3 }
+    },
+    "plainMeaning": "Shows how well your kidneys are filtering everyday waste from your blood.",
+    "lowNote": "Slightly lower values can relate to lower muscle mass.",
+    "highNote": "Higher values suggest the kidneys should be checked carefully by a doctor, and hydration/medicines reviewed.",
+    "questionsForDoctor": ["Are my kidneys filtering well, and are all my current medicines kidney-safe?"]
+  },
+  {
+    "id": "urea",
+    "testName": "Blood Urea / BUN",
+    "aliases": ["urea", "blood urea", "bun", "blood urea nitrogen"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 7, "max": 20, "borderlineHigh": 25 }
+    },
+    "plainMeaning": "Measures waste from protein breakdown filtered by the kidneys.",
+    "lowNote": "Lower levels can reflect low protein intake.",
+    "highNote": "Higher levels can happen with dehydration or kidney stress.",
+    "questionsForDoctor": ["Should I drink more fluids or get a follow-up kidney check?"]
+  },
+  {
+    "id": "egfr",
+    "testName": "eGFR (Estimated Glomerular Filtration Rate)",
+    "aliases": ["egfr", "gfr"],
+    "unit": "mL/min/1.73m2",
+    "ranges": {
+      "default": { "min": 90, "max": 150, "borderlineLow": 60 }
+    },
+    "plainMeaning": "Estimates overall kidney filtering speed.",
+    "lowNote": "Values below 60 sustained over time need a doctor's review.",
+    "highNote": "90 or above generally indicates good kidney filtration.",
+    "questionsForDoctor": ["How has my kidney function changed compared to earlier tests?"]
+  },
+  {
+    "id": "uric_acid",
+    "testName": "Serum Uric Acid",
+    "aliases": ["uric acid", "serum uric acid"],
+    "unit": "mg/dL",
+    "ranges": {
+      "adult_male": { "min": 3.4, "max": 7.0 },
+      "adult_female": { "min": 2.4, "max": 6.0 },
+      "default": { "min": 2.5, "max": 7.0 }
+    },
+    "plainMeaning": "A natural waste product from digesting certain foods; high levels can sometimes form crystals in joints.",
+    "lowNote": "Low uric acid is rarely an issue.",
+    "highNote": "High levels may be watched if you have joint pain or kidney stones.",
+    "questionsForDoctor": ["Do I need dietary adjustments for my uric acid level?"]
+  },
+  {
+    "id": "sgot",
+    "testName": "SGOT (AST)",
+    "aliases": ["sgot", "ast", "aspartate aminotransferase"],
+    "unit": "U/L",
+    "ranges": {
+      "default": { "min": 5, "max": 40, "borderlineHigh": 55 }
+    },
+    "plainMeaning": "An enzyme found mainly in the liver and muscles.",
+    "lowNote": "Low values are generally normal.",
+    "highNote": "Higher levels can happen when liver cells or muscles are stressed or inflamed.",
+    "questionsForDoctor": ["Could medicines, fatty liver, or viral illness explain an elevated AST?"]
+  },
+  {
+    "id": "sgpt",
+    "testName": "SGPT (ALT)",
+    "aliases": ["sgpt", "alt", "alanine aminotransferase"],
+    "unit": "U/L",
+    "ranges": {
+      "default": { "min": 7, "max": 45, "borderlineHigh": 60 }
+    },
+    "plainMeaning": "An enzyme mostly inside the liver that helps check liver health.",
+    "lowNote": "Low values are generally normal.",
+    "highNote": "Higher levels signal liver irritation from fatty liver, infections, alcohol, or certain medicines.",
+    "questionsForDoctor": ["Should we review any medicines or supplements I take for liver safety?"]
+  },
+  {
+    "id": "bilirubin",
+    "testName": "Total Bilirubin",
+    "aliases": ["bilirubin", "total bilirubin", "s. bilirubin"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 0.2, "max": 1.2, "borderlineHigh": 1.8 }
+    },
+    "plainMeaning": "A yellow pigment cleared by the liver; very high levels can make eyes or skin look yellow (jaundice).",
+    "lowNote": "Low levels are normal.",
+    "highNote": "Higher levels should be checked by a doctor to look at liver or gallbladder health.",
+    "questionsForDoctor": ["What is causing the bilirubin rise, and should I watch for yellow eyes or dark urine?"]
+  },
+  {
+    "id": "alp",
+    "testName": "Alkaline Phosphatase (ALP)",
+    "aliases": ["alp", "alkaline phosphatase"],
+    "unit": "U/L",
+    "ranges": {
+      "child": { "min": 100, "max": 350 },
+      "default": { "min": 44, "max": 147 }
+    },
+    "plainMeaning": "An enzyme found in bones and liver bile ducts.",
+    "lowNote": "Low levels are uncommon.",
+    "highNote": "Higher levels in growing children are normal; in adults, a doctor checks liver or bone causes.",
+    "questionsForDoctor": ["Is this ALP result related to liver, bile ducts, or bone health?"]
+  },
+  {
+    "id": "tsh",
+    "testName": "TSH (Thyroid Stimulating Hormone)",
+    "aliases": ["tsh", "thyroid stimulating hormone"],
+    "unit": "mIU/L",
+    "ranges": {
+      "default": { "min": 0.4, "max": 4.5, "borderlineLow": 0.3, "borderlineHigh": 5.5 }
+    },
+    "plainMeaning": "Signals from your brain telling your thyroid gland how fast to run your body's energy.",
+    "lowNote": "Low TSH can mean the thyroid is overactive.",
+    "highNote": "High TSH often means the thyroid is underactive and needs extra signal.",
+    "questionsForDoctor": ["Should we also look at Free T4 alongside this TSH result?"]
+  },
+  {
+    "id": "t3",
+    "testName": "Total / Free T3",
+    "aliases": ["t3", "free t3", "ft3"],
+    "unit": "ng/dL or pg/mL",
+    "ranges": {
+      "default": { "min": 80, "max": 200 }
+    },
+    "plainMeaning": "One of the active thyroid hormones controlling metabolism and energy.",
+    "lowNote": "Low levels may accompany low thyroid activity or illness.",
+    "highNote": "High levels can happen when the thyroid is overactive.",
+    "questionsForDoctor": ["How does my T3 look alongside TSH?"]
+  },
+  {
+    "id": "t4",
+    "testName": "Total / Free T4",
+    "aliases": ["t4", "free t4", "ft4", "thyroxine"],
+    "unit": "mcg/dL",
+    "ranges": {
+      "default": { "min": 5.0, "max": 12.0 }
+    },
+    "plainMeaning": "Main hormone produced by the thyroid gland.",
+    "lowNote": "Low T4 suggests underactive thyroid.",
+    "highNote": "High T4 suggests overactive thyroid.",
+    "questionsForDoctor": ["Does my T4 match my TSH result?"]
+  },
+  {
+    "id": "vit_d",
+    "testName": "Vitamin D (25-OH)",
+    "aliases": ["vitamin d", "vit d", "25-oh vitamin d", "25 hydroxy vitamin d"],
+    "unit": "ng/mL",
+    "ranges": {
+      "default": { "min": 30, "max": 100, "borderlineLow": 20 }
+    },
+    "plainMeaning": "Helps your body absorb calcium for strong bones, teeth, and muscles.",
+    "lowNote": "Low vitamin D is very common if you get limited morning sunlight.",
+    "highNote": "Very high vitamin D usually happens only from taking excess supplements.",
+    "questionsForDoctor": ["Would safe sunlight, diet, or a doctor-guided supplement help my Vitamin D?"]
+  },
+  {
+    "id": "vit_b12",
+    "testName": "Vitamin B12",
+    "aliases": ["vitamin b12", "b12", "cobalamin"],
+    "unit": "pg/mL",
+    "ranges": {
+      "default": { "min": 200, "max": 900, "borderlineLow": 180 }
+    },
+    "plainMeaning": "Supports healthy nerves, energy, and red blood cell production.",
+    "lowNote": "Low B12 can cause tiredness, tingling in hands or feet, or anemia.",
+    "highNote": "High B12 is commonly seen if taking B-vitamin supplements.",
+    "questionsForDoctor": ["Could low B12 explain fatigue or tingling, and how should I replenish it?"]
+  },
+  {
+    "id": "iron",
+    "testName": "Serum Iron",
+    "aliases": ["iron", "serum iron"],
+    "unit": "mcg/dL",
+    "ranges": {
+      "default": { "min": 60, "max": 170 }
+    },
+    "plainMeaning": "Measures iron currently moving in your blood to help make hemoglobin.",
+    "lowNote": "Low iron can reduce hemoglobin over time.",
+    "highNote": "High iron can occur after recent supplements or other conditions.",
+    "questionsForDoctor": ["Should we check ferritin to see my body's stored iron?"]
+  },
+  {
+    "id": "ferritin",
+    "testName": "Serum Ferritin",
+    "aliases": ["ferritin"],
+    "unit": "ng/mL",
+    "ranges": {
+      "adult_male": { "min": 30, "max": 300 },
+      "adult_female": { "min": 15, "max": 150 },
+      "default": { "min": 20, "max": 250 }
+    },
+    "plainMeaning": "Shows how much iron your body has stored in reserve.",
+    "lowNote": "Low ferritin means iron stores are running low even before anemia shows up.",
+    "highNote": "High ferritin can happen with inflammation or excess iron storage.",
+    "questionsForDoctor": ["Are my iron stores adequate?"]
+  },
+  {
+    "id": "calcium",
+    "testName": "Serum Calcium",
+    "aliases": ["calcium", "serum calcium"],
+    "unit": "mg/dL",
+    "ranges": {
+      "default": { "min": 8.5, "max": 10.5 }
+    },
+    "plainMeaning": "Essential mineral for strong bones, nerves, and muscle contraction.",
+    "lowNote": "Low calcium can relate to low vitamin D or parathyroid balance.",
+    "highNote": "High calcium should be evaluated by a doctor.",
+    "questionsForDoctor": ["Is my calcium balanced with my vitamin D level?"]
+  },
+  {
+    "id": "sodium",
+    "testName": "Serum Sodium (Na+)",
+    "aliases": ["sodium", "na", "na+"],
+    "unit": "mEq/L",
+    "ranges": {
+      "default": { "min": 135, "max": 145 }
+    },
+    "plainMeaning": "Key salt electrolyte that balances water in your body and supports nerves.",
+    "lowNote": "Low sodium can cause confusion or weakness and needs medical review.",
+    "highNote": "High sodium often relates to dehydration.",
+    "questionsForDoctor": ["Could fluid intake or medicines be affecting my sodium?"]
+  },
+  {
+    "id": "potassium",
+    "testName": "Serum Potassium (K+)",
+    "aliases": ["potassium", "k", "k+"],
+    "unit": "mEq/L",
+    "ranges": {
+      "default": { "min": 3.5, "max": 5.1 }
+    },
+    "plainMeaning": "Electrolyte vital for steady heartbeat and muscle strength.",
+    "lowNote": "Low potassium can happen after vomiting, diarrhea, or certain water pills.",
+    "highNote": "High potassium needs prompt medical review to protect heart rhythm.",
+    "questionsForDoctor": ["Do any of my medicines or kidney checks affect potassium?"]
+  },
+  {
+    "id": "bp_systolic",
+    "testName": "Blood Pressure (Systolic / Upper)",
+    "aliases": ["systolic", "bp upper", "blood pressure systolic", "bp"],
+    "unit": "mmHg",
+    "ranges": {
+      "default": { "min": 90, "max": 120, "borderlineHigh": 139 }
+    },
+    "plainMeaning": "Pressure in your blood vessels when your heart beats.",
+    "lowNote": "Below 90 mmHg with dizziness should be checked quickly.",
+    "highNote": "Repeated readings above 130–140 mmHg should be reviewed with a doctor.",
+    "questionsForDoctor": ["Should I track my blood pressure at home over a few days?"]
+  },
+  {
+    "id": "spo2",
+    "testName": "Oxygen Saturation (SpO2)",
+    "aliases": ["spo2", "oxygen saturation", "pulse ox", "oxygen"],
+    "unit": "%",
+    "ranges": {
+      "default": { "min": 95, "max": 100, "borderlineLow": 92 }
+    },
+    "plainMeaning": "Percentage of oxygen carried by your red blood cells.",
+    "lowNote": "Below 92% (or sudden drop with breathlessness) needs urgent medical care.",
+    "highNote": "95%–100% is normal on room air.",
+    "questionsForDoctor": ["What oxygen level is normal for my breathing condition?"]
+  }
+]
